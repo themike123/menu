@@ -1,0 +1,130 @@
+@font-face{
+    font-family: "BebasNeue-Regular";
+    src: url("../font/BebasNeue/BebasNeue-Regular.otf") format("truetype");
+}
+
+@font-face{
+    font-family: "BebasNeue-Bold";
+    src: url("../font/BebasNeue/BebasNeue-Bold.otf") format("truetype");
+}
+
+@font-face{
+    font-family: "BebasNeue-Book";
+    src: url("../font/BebasNeue/BebasNeue-Book.otf") format("truetype");
+}
+
+body{
+    font-family: "BebasNeue-Regular";
+    padding-top: 3.8rem;
+}
+
+header{
+    background-color: #f8f9fa!important;
+    padding: 5px;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 1030;
+}
+.content-opciones a{
+    letter-spacing: 0.2rem;
+    font-size: 1.4rem;
+    text-decoration: none;
+}
+
+.li-btn-opciones1 .btn-alimentos{    
+    
+    border: solid 1px #002d4f;
+    border-radius: .7rem;
+    -moz-border-radius: .7rem;
+    -webkit-border-radius: .7rem;    
+    padding-top: .7rem;
+    padding-bottom: .3rem;
+    padding-right: .6rem;
+    padding-left: .6rem;
+    color: white;
+    background-color: #002d4f;
+    margin-right: 10rem;
+}
+
+.li-btn-opciones2 .btn-bebidas{
+    border: solid 1px #002d4f;
+    border-radius: .7rem;
+    -moz-border-radius: .7rem;
+    -webkit-border-radius: .7rem;        
+    color: #002d4f;
+    padding-top: .7rem;
+    padding-bottom: .3rem;
+    padding-right: 1.4rem;
+    padding-left: 1.4rem;
+    margin-left: 10rem;
+}
+
+@media (max-width: 768px) {
+    body{
+        padding-top: 3.8rem;
+    }
+    .sinpadding{
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .li-btn-opciones1 .btn-alimentos{        
+        border-radius: .7rem;
+        -moz-border-radius: .7rem;
+        -webkit-border-radius: .7rem;        
+        padding-top: .7rem;
+        padding-bottom: .3rem;
+        padding-right: .6rem;
+        padding-left: .6rem;        
+        margin-right: 8rem;
+    }
+    
+    .li-btn-opciones2 .btn-bebidas{        
+        border-radius: .7rem;
+        -moz-border-radius: .7rem;
+        -webkit-border-radius: .7rem;        
+        padding-top: .7rem;
+        padding-bottom: .3rem;
+        padding-right: 1.4rem;
+        padding-left: 1.4rem;
+        margin-left: 8rem;
+    }
+}
+
+@media (max-width: 575px) {
+    body{
+        padding-top: 3.4rem;
+    }
+    .content-opciones a{
+        letter-spacing: 0.2rem;
+        font-size: 1rem;
+    }
+
+    .li-btn-opciones1 .btn-alimentos{        
+        border-radius: .7rem;
+        -moz-border-radius: .7rem;
+        -webkit-border-radius: .7rem;        
+        padding-top: .7rem;
+        padding-bottom: .3rem;
+        padding-right: .6rem;
+        padding-left: .6rem;        
+        margin-right: 1rem;
+    }
+    
+    .li-btn-opciones2 .btn-bebidas{
+        border-radius: .7rem;
+        -moz-border-radius: .7rem;
+        -webkit-border-radius: .7rem;        
+        padding-top: .7rem;
+        padding-bottom: .3rem;
+        padding-right: 1.4rem;
+        padding-left: 1.4rem;
+        margin-left: 1rem;
+    }
+}
+
+.li-btn-landing img{
+    height: 1.8rem;
+    width: auto;
+}
